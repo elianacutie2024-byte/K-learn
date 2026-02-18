@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Korean Learning App</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #ff8c42;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav button {
+            background-color: #ff8c42;
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            margin: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        nav button:hover {
+            background-color: #e6762f;
+        }
+
+        section {
+            padding: 30px;
+            display: none;
+        }
+
+        section.active {
+            display: block;
+        }
+
+        .lesson {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        input {
+            padding: 10px;
+            width: 90%;
+            margin: 10px 0;
+            font-size: 16px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #ddd;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+    </style>
+
+    <script>
+        function showSection(id) {
+            const sections = document.querySelectorAll("section");
+            sections.forEach(section => section.classList.remove("active"));
+            document.getElementById(id).classList.add("active");
+        }
+
+        function testLogin() {
+            alert("This is a test login. No data is saved yet.");
+        }
+    </script>
+</head>
+
+<body>
+
+<header>
+    <h1>Korean Learning App</h1>
+    <p>Learn Korean step by step — beginner friendly 🇰🇷</p>
+</header>
+
+<nav>
+    <button onclick="showSection('login')">Login</button>
+    <button onclick="showSection('signup')">Sign Up</button>
+    <button onclick="showSection('lessons')">View Lessons</button>
+</nav>
+
+<!-- LOGIN -->
+<section id="login" class="active">
+    <div class="lesson">
+        <h2>Login</h2>
+        <input type="text" placeholder="Username">
+        <input type="password" placeholder="Password">
+        <br>
+        <button onclick="testLogin()">Login</button>
+        <p><em>Testing mode — no real accounts yet.</em></p>
+    </div>
+</section>
+
+<!-- SIGN UP -->
+<section id="signup">
+    <div class="lesson">
+        <h2>Sign Up</h2>
+        <input type="text" placeholder="Create Username">
+        <input type="password" placeholder="Create Password">
+        <br>
+        <button onclick="testLogin()">Create Account</button>
+        <p><em>Testing mode — accounts are not saved.</em></p>
+    </div>
+</section>
+
+<!-- LESSONS -->
+<section id="lessons">
+
+    <!-- LESSON 1 -->
+    <div class="lesson">
+        <h2>Lesson 1: Hangul Basics</h2>
+        <p><strong>Hangul</strong> is the Korean alphabet.</p>
+        <p>Example vowels:</p>
+        <ul>
+            <li>ㅏ = a</li>
+            <li>ㅓ = eo</li>
+            <li>ㅗ = o</li>
+            <li>ㅜ = u</li>
+        </ul>
+    </div>
+
+    <!-- LESSON 2 -->
+    <div class="lesson">
+        <h2>Lesson 2: Greetings</h2>
+        <p>Common Korean greetings:</p>
+        <ul>
+            <li><strong>안녕하세요</strong> – Hello</li>
+            <li><strong>안녕</strong> – Hi / Bye (casual)</li>
+            <li><strong>감사합니다</strong> – Thank you (formal)</li>
+            <li><strong>고마워요</strong> – Thank you (polite)</li>
+        </ul>
+        <p>💡 Tip: Use polite speech when talking to adults.</p>
+    </div>
+
+    <!-- LESSON 3 -->
+    <div class="lesson">
+        <h2>Lesson 3: Korean Sentence Order</h2>
+        <p>Korean sentences usually follow this order:</p>
+        <p><strong>Subject + Object + Verb</strong></p>
+        <p>Example:</p>
+        <ul>
+            <li>나는 밥을 먹어요</li>
+            <li>I rice eat</li>
+            <li>Meaning: I eat rice</li>
+        </ul>
+        <p>💡 The verb almost always comes LAST.</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Korean Learning App</p>
+    <p>Created by <strong>Eliana Mwenge Bwalya</strong></p>
+    <p>Personal educational project for learning Korean.</p>
+</footer>
+
+</body>
+</html>
